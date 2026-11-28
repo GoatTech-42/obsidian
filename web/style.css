@@ -45,3 +45,19 @@ html{scrollbar-width:thin;scrollbar-color:var(--n-300) transparent}
 .tablewrap{scrollbar-width:thin;scrollbar-color:var(--n-300) transparent}
 nav a{text-decoration:none;color:var(--dim);transition:color var(--t-fast) var(--ease)}
 nav a:hover{color:var(--text-strong)}
+
+
+/* Responsive header and wide monitor workspace sizing. */
+@media (min-width:1600px){
+  header{max-width:2560px;padding-inline:clamp(48px,7vw,160px)}
+  main,footer{max-width:2240px;padding-inline:64px}
+  .intro{max-width:1180px}
+  .workbench{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;padding:32px}
+  .researchgrid{gap:64px}
+}
+@media (max-width:800px){
+  header{flex-wrap:nowrap;gap:10px;padding-block:16px}
+  .brand{font-size:clamp(20px,6vw,25px);letter-spacing:-.7px}
+  nav{gap:clamp(6px,2vw,12px);flex-wrap:nowrap}
+  nav a{white-space:nowrap;font-size:clamp(12px,3.4vw,14px)}
+}

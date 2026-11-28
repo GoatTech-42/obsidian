@@ -1,3 +1,5 @@
 /target/
 /node_modules/
 /evidence/*.png
+/evidence/browser-qa.json
+/evidence/site-assets/
